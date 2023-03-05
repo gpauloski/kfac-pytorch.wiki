@@ -1,3 +1,3 @@
-## Welcome to the kfac_pytorch wiki!
+## Welcome to the `kfac-pytorch` wiki!
 
 The wiki is currently under development.
