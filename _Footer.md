@@ -1,0 +1,1 @@
+Copyright © 2021—Present by [Greg Pauloski](https://gregpauloski.com/)
