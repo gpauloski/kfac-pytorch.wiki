@@ -146,8 +146,11 @@ for i, (data, target) in enumerate(train_loader):
     preconditioner.step()
     scaler.step(optimizer)
     scaler.update()
-...
 ```
 See the [PyTorch mixed-precision docs](https://pytorch.org/docs/stable/notes/amp_examples.html#typical-mixed-precision-training) for more information.
 
-F-FAC does **not** support NVIDIA AMP because some operations used in K-FAC (`torch.inverse` and `torch.symeig`) do not support half-precision inputs, and NVIDIA AMP does not have functionality for disabling autocast in certain code regions.
+K-FAC does **not** support NVIDIA AMP because some operations used in K-FAC (`torch.inverse` and `torch.symeig`) do not support half-precision inputs, and NVIDIA AMP does not have functionality for disabling autocast in certain code regions.
+
+### Gradient Accumulation
+
+If training with gradient accumulation, step the `accumulation_steps` parameter of the `KFACPreconditioner` accordingly. This will ensure that the forward and backward pass hooks on each registered module correctly adjust how frequently to capture intermediate data depending on the `factor_update_steps` and `accumulation_steps`.
