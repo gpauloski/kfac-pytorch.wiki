@@ -1,7 +1,9 @@
-[Home](https://github.com/gpauloski/kfac-pytorch/wiki)
+# Table of Contents
 
-[Getting Started](https://github.com/gpauloski/kfac-pytorch/wiki/Getting-Started)
+## [Home](https://github.com/gpauloski/kfac-pytorch/wiki)
 
-[Advanced Usage](https://github.com/gpauloski/kfac-pytorch/wiki/Advanced-Usage)
+## [Getting Started](https://github.com/gpauloski/kfac-pytorch/wiki/Getting-Started)
 
-[Custom Preconditioners](https://github.com/gpauloski/kfac-pytorch/wiki/Custom-Preconditioners)
+## [Advanced Usage](https://github.com/gpauloski/kfac-pytorch/wiki/Advanced-Usage)
+
+## [Custom Preconditioners](https://github.com/gpauloski/kfac-pytorch/wiki/Custom-Preconditioners)
