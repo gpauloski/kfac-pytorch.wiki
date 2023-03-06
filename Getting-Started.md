@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 
 1. **Create an environment.**
